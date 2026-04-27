@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "bits-ui-mcp": {
+      "command": "bits-ui-mcp"
+    }
+  }
+}

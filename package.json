@@ -1,0 +1,30 @@
+{
+  "name": "bits-ui-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for bits-ui.com documentation",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "bits-ui-mcp": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "vitest",
+    "test:run": "vitest run"
+  },
+  "mcpName": "io.github.jream/bits-ui-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jream/bits-ui-mcp.git"
+  },
+  "files": [
+    "src"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.5"
+  }
+}

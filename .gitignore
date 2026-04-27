@@ -1,0 +1,12 @@
+# Ignore
+.cocoindex_code/
+node_modules/
+dist/
+*.tsbuildinfo
+*.tgz
+claude/
+.claude/
+certificates
+
+# Some kind of Mac file?
+.DS_Store

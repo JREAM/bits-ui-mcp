@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jream/bits-ui-mcp",
+  "description": "MCP server for bits-ui.com documentation",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/jream/bits-ui-mcp",
+    "source": "github"
+  },
+  "packages": [{
+    "registryType": "npm",
+    "identifier": "bits-ui-mcp-server",
+    "version": "1.0.0",
+    "transport": { "type": "stdio" }
+  }]
+}
